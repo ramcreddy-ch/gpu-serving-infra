@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.env
+.coverage
+htmlcov/
+
+# terraform
+04_infra_terraform/.terraform/
+04_infra_terraform/.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+
+.vscode/
+.idea/
